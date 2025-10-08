@@ -9,3 +9,8 @@ public interface IProducto {
     Producto buscarPorId(Long id);
     boolean eliminar(Long id);
 }
+
+
+
+
+
