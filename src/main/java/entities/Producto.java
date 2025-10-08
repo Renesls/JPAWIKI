@@ -11,7 +11,9 @@ import lombok.Setter;
 public class Producto {
 
     @Id
+
     @GeneratedValue(strategy = GenerationType.IDENTITY)
+
     private Long id;
 
     @Column(name = "nombre", length = 100, nullable = false)
