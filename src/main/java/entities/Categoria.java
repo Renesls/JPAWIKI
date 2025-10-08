@@ -9,11 +9,11 @@ import lombok.Setter;
 @Getter
 @Setter
 public class Categoria {
-    
+
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
-    
+
     @Column(name = "nombre", length = 50, nullable = false)
     private String nombre;
 
